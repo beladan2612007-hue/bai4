@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <!-- Liên kết đến file CSS riêng biệt -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Khung hiển thị lớn, nơi hình nền và chữ sẽ thay đổi -->
+    <div id="image">
+        Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.
+    </div>
+
+    <!-- Khu vực chứa các hình ảnh nhỏ -->
+    <div class="gallery">
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" 
+             alt="Phong cảnh núi non hùng vĩ" 
+             onmouseover="update(this)" 
+             onmouseout="undo()">
+
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05" 
+             alt="Cánh đồng sương mù ban mai" 
+             onmouseover="update(this)" 
+             onmouseout="undo()">
+
+        <img class="preview" 
+             src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d" 
+             alt="Con đường xuyên qua khu rừng" 
+             onmouseover="update(this)" 
+             onmouseout="undo()">
+    </div>
+
+    <!-- Liên kết đến file JavaScript riêng biệt -->
+    <script src="script.js"></script>
+</body>
+</html>
